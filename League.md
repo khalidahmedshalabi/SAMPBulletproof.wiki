@@ -1,0 +1,26 @@
+# What is league?
+>*We can stop begging for a chair in ESL because we've got our own league system now which is specially designed & prepared for us. Bulletproof League (beta) system offers a competitive gameplay with clans and players ranking system which is based on A/D matches (TCW/CW). In addition to that, we've set up a special ranking system for some pro weapons (e.g Top Sniper, Top Deagler and etc...) which brings more rivalries for various fields and lets particular players shine.*
+
+### Scoreboard
+Complete statistics of clans and players could be found **[here](http://www.infinite-gaming.ml/khk/league/leagueplayers.php)**. Moreover, you can have a list of top 10 clans and players by typing */leaguestats* while being in-game.
+
+### Registration
+- To register yourself in the league, just pass through this page: **[player registration](http://www.infinite-gaming.ml/khk/league/register.php)**
+- Registering your clan (*ft clans are allowed*) could be easily done in this page: **[clan registration](http://www.infinite-gaming.ml/khk/league/registerclan.php)**
+
+##### You can also [join a clan](http://www.infinite-gaming.ml/khk/league/joinclan.php) if you're a player.
+##### But if you're a leader, you should be [viewing join requests](http://www.infinite-gaming.ml/khk/league/acceptclan.php).
+
+### How to play
+
+- ##### Play as a clan
+Make sure your clan and enemy clan are registered in the league as well as players are registered & added to those clans. Then just enable match mode with correct clan tags and finally type `/league clan 4` (**note**: this `4` means you wanna start a 4v4 match, you can change that if you want).
+
+- ##### Play as a fun-team (ft)
+This is even easier. Just enable match mode with any random ft name (*e.g /war A B*), switch players to correct teams and then type `/league ft 4` (**note**: same as clans, this `4` means you wanna start a 4v4 match, you can change that if you want).
+
+### Points and score
+- Win a round = +1 point for the whole clan and for players who has played this round.
+- Lose a round = -1 point for the whole clan and for players who has played this round.
+- For instance, if a match between X and Y ends with score (X: 7 - 2 :Y), X wins +5 points whereas Y loses -5 points.
+- If you're playing as a (*not registered*) FT, there are no points for clan. Only you get individual points.
