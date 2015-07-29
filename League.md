@@ -24,3 +24,14 @@ This is even easier. Just enable match mode with any random ft name (*e.g /war A
 - Lose a round = -1 point for the whole clan and for players who has played this round.
 - For instance, if a match between X and Y ends with score (X: 7 - 2 :Y), X wins +5 points whereas Y loses -5 points.
 - If you're playing as a (*not registered*) FT, there are no points for clan. Only you get individual points.
+
+### League official servers
+
+These are league official servers. Fox AKA. Sensei owns, manages, supports and pays for these servers. Contact him if you need help: FoxSensei (on Evolve). Once you're in the server, you can check out /leaguehelp for some little help on how to start a match.
+
+**League Servers IP Addresses**
+- League server 1: 5.230.139.110:1001
+- League server 2: 5.230.139.110:1002
+- League server 3: 5.230.139.110:1003
+- League server 4: 5.230.139.110:1004
+- League server 5: 5.230.139.110:1005
