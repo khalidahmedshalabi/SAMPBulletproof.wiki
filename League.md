@@ -20,10 +20,15 @@ Make sure your clan and enemy clan are registered in the league as well as playe
 This is even easier. Just enable match mode with any random ft name (*e.g /war A B*), switch players to correct teams and then type `/league ft 4` (**note**: same as clans, this `4` means you wanna start a 4v4 match, you can change that if you want).
 
 ### Points and score
-- Win a round = +1 point for the whole clan and for players who has played this round.
-- Lose a round = -1 point for the whole clan and for players who has played this round.
+##### Clan
+- Win a round = +1 point for the clan
+- Lose a round = -1 point for the clan
 - For instance, if a match between X and Y ends with score (X: 7 - 2 :Y), X wins +5 points whereas Y loses -5 points.
 - If you're playing as a (*not registered*) FT, there are no points for clan. Only you get individual points.
+
+##### Player
+- Player's points is based on damage and HP. The formula is *Points = Damage - HP Lost*
+- For instance, if you do 50 damage and lose 30 HP, you get 20 points and so on.
 
 ### League official servers
 
