@@ -2,7 +2,7 @@
 >*We can stop begging for a chair in ESL because we've got our own league system now which is specially designed & prepared for us. Bulletproof League (beta) system offers a competitive gameplay with clans and players ranking system which is based on A/D matches (TCW/CW). In addition to that, we've set up a special ranking system for some pro weapons (e.g Top Sniper, Top Deagler and etc...) which brings more rivalries for various fields and lets particular players shine.*
 
 ### Scoreboard
-Complete statistics of clans and players could be found **[here](http://www.infinite-gaming.ml/khk/league/leagueplayers.php)**. Moreover, you can have a list of top 10 clans and players by typing `/leaguestats` while being in-game.
+Complete statistics of clans and players could be found **[here](http://www.infinite-gaming.ml/khk/league/leagueplayers.php)**. Moreover, you can have a list of top clans and players by typing `/leaguestats` while being in-game.
 
 ### Registration
 - To register yourself in the league, just pass through this page: **[player registration](http://www.infinite-gaming.ml/khk/league/register.php)**
