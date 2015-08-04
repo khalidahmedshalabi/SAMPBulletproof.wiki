@@ -1,3 +1,5 @@
+*Short: [League Control Panel](http://www.infinite-gaming.ml/khk/index.php?board=33.0)*
+
 # What is league?
 >*We can stop begging for a chair in ESL because we've got our own league system now which is specially designed & prepared for us. Bulletproof League (beta) system offers a competitive gameplay with clans and players ranking system which is based on A/D matches (TCW/CW). In addition to that, we've set up a special ranking system for some pro weapons (e.g Top Sniper, Top Deagler and etc...) which brings more rivalries for various fields and lets particular players shine.*
 
