@@ -1,6 +1,7 @@
 **Releases and pre-releases can be found [here](https://github.com/KHKKhalid/Bulletproof-Gamemode/releases)!**
 
 - *filterscripts\heliboard.amx* - this is an **additional** file. It attaches a board to vehicle ID: 563 which is called Raindance.
+- *filterscripts\anticbug.amx* - Anti crouch bug script.
 - *gamemodes\bulletproof.amx* - this is the main gamemode file.
 - *plugins\sampac.so* - this is [WhiteTiger's AC plugin](http://www.samp-ac.com/) compiled for linux.
 - *plugins\sampac.dll* - this is [WhiteTiger's AC plugin](http://www.samp-ac.com/) compiled for windows.
