@@ -19,8 +19,8 @@ Complete statistics of clans and players could be found **[here](http://www.infi
 
 ### Points and score
 ##### Clan
-- Win a round = +1 point for the clan
-- Lose a round = -1 point for the clan
+- Win a round = +100 points for the clan
+- Lose a round = -100 points for the clan
 - If you're playing as a (*not registered*) FT, individual points are automatically added to clan points (*if you're in one*).
 
 ##### Player
