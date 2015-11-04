@@ -15,7 +15,7 @@ Complete statistics of clans and players could be found **[here](http://www.infi
 
 ### How to play
 
-[Find a match](http://infinite-gaming.ml/khk/matchfinder/index.php)
+#[Find a match](http://infinite-gaming.ml/khk/matchfinder/index.php)
 
 ### Points and score
 ##### Clan
