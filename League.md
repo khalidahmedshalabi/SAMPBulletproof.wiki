@@ -34,3 +34,6 @@ Complete statistics of clans and players could be found **[here](http://www.infi
 - League server 1: 52.29.69.96:1001
 - League server 2: 52.29.69.96:1002
 - League server 3: 52.29.69.96:1003
+
+### Seasons
+- [October Season (BETA SEASON)](http://www.infinite-gaming.ml/khk/league/october_winners.html)
