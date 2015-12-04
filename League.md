@@ -13,5 +13,8 @@
 - You also get points for various things like headshots, saving checkpoint and etc.
 - Your points are automatically added to your clan points (if you are in one).
 
+### AC Matches
+You get bonus points if you play on a server with AC.
+
 ### Seasons
 - [October Season (BETA SEASON)](http://www.infinite-gaming.ml/khk/league/october_winners.html)
