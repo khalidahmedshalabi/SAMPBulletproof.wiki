@@ -16,5 +16,4 @@
 ### AC Matches
 You get bonus points if you play on a server with AC.
 
-### Seasons
-- [October Season (BETA SEASON)](http://www.infinite-gaming.ml/khk/league/october_winners.html)
+### [Seasons] (http://www.infinite-gaming.ml/khk/league/history.php)
