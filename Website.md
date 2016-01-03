@@ -1,1 +1,1 @@
-http://www.infinite-gaming.ml/khk/bulletproofgm/
+wwww.bulletproof.ml
