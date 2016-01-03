@@ -2,6 +2,7 @@
 
 - *filterscripts\heliboard.amx* - this is an **additional** file. It attaches a board to vehicle ID: 563 which is called Raindance.
 - *filterscripts\anticbug.amx* - Anti crouch bug script.
+- *filterscripts\xmas.amx* - Christmas mode script.
 - *gamemodes\bulletproof.amx* - this is the main gamemode file.
 - *plugins\sampac.so* - this is [WhiteTiger's AC plugin](http://www.samp-ac.com/) compiled for linux.
 - *plugins\sampac.dll* - this is [WhiteTiger's AC plugin](http://www.samp-ac.com/) compiled for windows.
