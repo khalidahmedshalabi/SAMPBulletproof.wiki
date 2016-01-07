@@ -5,7 +5,7 @@
 
 #####You just need to run [Bulletproof Gamemode](https://github.com/KHKKhalid/Bulletproof-Gamemode/releases) on your server and everything should work automatically in background. Check /leaguecmds for all league commands.
 
-### [Website](http://www.bulletproof.2hell.com)
+### [Website](KHKKhalid.github.io/SAMPBulletproof)
 
 ### Points
 - Player's points is based on damage and HP. The formula is *Points = Damage - HP Lost*
